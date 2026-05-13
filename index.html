@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Track how many emails and internship applications you have sent.">
+    <title>Application Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>My Application Tracker</h1>
+            <p>Keep grinding. Track your progress below.</p>
+        </header>
+
+        <div class="tracker-grid">
+            <!-- Emails Counter -->
+            <section class="card glass-effect">
+                <div class="card-icon">✉️</div>
+                <h2>Emails Sent</h2>
+                <div class="counter-display">
+                    <button class="btn btn-icon" id="dec-email" aria-label="Decrease emails sent">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </button>
+                    <span class="count" id="count-email">0</span>
+                    <button class="btn btn-icon" id="inc-email" aria-label="Increase emails sent">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Internships Counter -->
+            <section class="card glass-effect">
+                <div class="card-icon">💼</div>
+                <h2>Internships Applied</h2>
+                <div class="counter-display">
+                    <button class="btn btn-icon" id="dec-intern" aria-label="Decrease internships applied">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </button>
+                    <span class="count" id="count-intern">0</span>
+                    <button class="btn btn-icon" id="inc-intern" aria-label="Increase internships applied">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <button class="btn btn-danger" id="reset-all">Reset Counters</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
